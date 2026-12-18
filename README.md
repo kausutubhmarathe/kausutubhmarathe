@@ -1,5 +1,6 @@
- <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=850&lines=Hi+There!+%F0%9F%91%8B;I'm+Kaustubh+Marathe;AI+%26+Data+Science+Student;Exploring+Generative+AI+%26+Machine+Learning;Building+Intelligent+Applications" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=850&lines=Hi+There!+👋;I'm+Kaustubh+Marathe;AI+%26+Data+Science+Student;Exploring+Generative+AI+%26+Machine+Learning;Building+Intelligent+Applications" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Kaustubh Marathe</h1>
@@ -38,12 +39,14 @@
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
+
 - Python
 - C++
 - JavaScript
 - SQL
 
 ### 🌐 Web Development
+
 - HTML
 - CSS
 - React.js
@@ -52,6 +55,7 @@
 - TypeScript
 
 ### 🤖 AI & Data Science
+
 - Artificial Intelligence
 - Machine Learning Fundamentals
 - Generative AI
@@ -59,6 +63,7 @@
 - Data Science
 
 ### ⚙️ Tools & Technologies
+
 - Git & GitHub
 - SQLite
 - REST APIs
@@ -82,6 +87,30 @@ A platform designed to help users discover suitable AI agents, understand how to
 An AI-focused platform designed to identify revenue leaks, analyze their root causes, and suggest potential recovery actions.
 
 🔗 [View RevenueGuard AI Repository](https://github.com/kausutubhmarathe/RevenueGuard-AI)
+
+---
+
+## 🏆 Certificates & Achievements
+
+### 🥇 Hackathon Certificates
+
+Certificates from hackathons, competitions, and technical events.
+
+<p>
+  <a href="https://drive.google.com/drive/folders/1rlJHtXFB7MjDxj8-YylBtzqkuTSWi0gD?usp=drive_link">
+    <img src="https://img.shields.io/badge/View-Hackathon_Certificates-blue?style=for-the-badge&logo=google-drive&logoColor=white" />
+  </a>
+</p>
+
+### 📜 Course Certificates
+
+Certificates from completed courses, technical training, and professional learning programs.
+
+<p>
+  <a href="https://drive.google.com/drive/folders/1djCzRwm3JH4yskMHujmNCmGHITuTS-mn?usp=drive_link">
+    <img src="https://img.shields.io/badge/View-Course_Certificates-success?style=for-the-badge&logo=google-drive&logoColor=white" />
+  </a>
+</p>
 
 ---
 
